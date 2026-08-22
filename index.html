@@ -15,6 +15,10 @@
         .price { color: #00ffcc; font-weight: bold; font-size: 18px; margin: 10px 0; }
         ul { list-style: none; padding: 0; margin: 10px 0; }
         li { padding: 8px 0; border-bottom: 1px solid #3d3d3d; display: flex; justify-content: space-between; align-items: center; }
+        .payment-grid { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 15px; }
+        .payment-card { background-color: #292929; border: 1px solid #00ffcc; padding: 15px; border-radius: 8px; width: 220px; text-align: center; }
+        .payment-card h4 { margin: 5px 0; color: #00ffcc; }
+        .payment-card p { font-size: 13px; color: #cccccc; margin: 5px 0 0 0; }
     </style>
 </head>
 <body>
@@ -62,10 +66,24 @@
         </div>
     </div>
 
-    <!-- قسم طرق الدفع -->
+    <!-- قسم طرق الدفع المحدث -->
     <div class="section">
-        <h2>💳 طرق الدفع</h2>
-        <p>سيتم إضافة طرق الدفع المتاحة محلياً وعالمياً هنا قريباً.</p>
+        <h2>💳 طرق الدفع المتاحة</h2>
+        <p>نقبل الدفع عبر الطرق التالية لتسهيل عملية الشحن:</p>
+        <div class="payment-grid">
+            <!-- بطاقة شام كاش -->
+            <div class="payment-card">
+                <span style="font-size: 30px;">📱</span>
+                <h4>شام كاش (Cham Cash)</h4>
+                <p>الدفع المباشر والآمن محلياً</p>
+            </div>
+            <!-- بطاقة بايننس -->
+            <div class="payment-card">
+                <span style="font-size: 30px;">🔶</span>
+                <h4>بايننس (Binance / USDT)</h4>
+                <p>الدفع عبر العملات الرقمية عالمياً</p>
+            </div>
+        </div>
     </div>
 
     <footer>
